@@ -1,0 +1,6 @@
+@ArchLens.Api_HostAddress = http://localhost:5036
+
+GET {{ArchLens.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
