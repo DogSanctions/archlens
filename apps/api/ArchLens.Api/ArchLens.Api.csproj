@@ -11,4 +11,10 @@
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\ArchLens.Application\ArchLens.Application.csproj" />
+    <ProjectReference Include="..\ArchLens.Infrastructure\ArchLens.Infrastructure.csproj" />
+    <ProjectReference Include="..\ArchLens.Contracts\ArchLens.Contracts.csproj" />
+  </ItemGroup>
+
 </Project>
